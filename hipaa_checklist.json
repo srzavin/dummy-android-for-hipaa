@@ -1,0 +1,2281 @@
+[
+    {
+        "controlCode": "164.308(a)(1)(ii)(A)",
+        "title": "Risk Analysis",
+        "officialText": null,
+        "type": null,
+        "order": 1,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Confirm automated SAST/SCA scanning runs in CI/CD to identify technical vulnerabilities affecting ePHI",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Verify authenticated vulnerability scans run against all systems that create, receive, maintain, or transmit ePHI",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Obtain and review most recent risk analysis report — confirm it covers all ePHI sources, threats, vulnerabilities, likelihood, and impact",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify scope includes all workforce members, locations, and third-party systems touching ePHI",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm risk analysis is updated at defined frequency or after significant environmental/operational changes",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(1)(ii)(B)",
+        "title": "Risk Management",
+        "officialText": null,
+        "type": null,
+        "order": 2,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review risk management plan and confirm it addresses all risks identified in the risk analysis",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify risk response decisions are documented (mitigate, transfer, accept, avoid) with rationale",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm risk acceptance is approved by appropriate authority (Privacy Officer, CISO, or equivalent)",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check POA&M or equivalent tracking system records remediation milestones and status",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify risk management plan is reviewed and updated at defined frequency",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(1)(ii)(D)",
+        "title": "Information System Activity Review",
+        "officialText": null,
+        "type": null,
+        "order": 4,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify logging is implemented for all ePHI access, modification, deletion, and transmission events",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review audit log review procedures and frequency (at minimum weekly for high-risk systems)",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm SIEM or log aggregation tool is deployed and covers all ePHI systems",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify review activities are documented (analyst notes, SIEM tickets, review reports)",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm anomalous activity triggers investigation and, where required, incident response",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(2)",
+        "title": "Security Official",
+        "officialText": null,
+        "type": null,
+        "order": 5,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify a Security Official (HIPAA Security Officer) has been formally designated in writing",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm the Security Official has defined authority and responsibilities documented in a job description or charter",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify the Security Official has access to necessary resources to carry out responsibilities",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check the Security Official is reachable and known to all workforce members",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm the role is currently filled by a qualified individual and the designation is current",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(3)(ii)(A)",
+        "title": "Authorisation and/or Supervision",
+        "officialText": null,
+        "type": null,
+        "order": 6,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review authorisation procedures for workforce access to ePHI systems",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify access is granted only based on job function and minimum necessary principle",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm supervisory controls are in place for workforce members working with ePHI",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check evidence that access requests require documented business justification and approval",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify authorisation records are maintained for all ePHI system access",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(4)(ii)(A)",
+        "title": "Isolating Healthcare Clearinghouse Functions",
+        "officialText": null,
+        "type": null,
+        "order": 9,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify healthcare clearinghouse functions are implemented in isolated, segmented systems",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Confirm no commingling of clearinghouse ePHI with other organisational data in code/config",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review network architecture showing clearinghouse system isolation",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify access controls restrict clearinghouse data to authorised personnel only",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm security controls on clearinghouse functions are documented",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(4)(ii)(B)",
+        "title": "Access Authorisation",
+        "officialText": null,
+        "type": null,
+        "order": 10,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review access authorisation policies and procedures",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify access to ePHI is granted based on minimum necessary principle and role",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm access requests require documented approval by appropriate authority",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check access authorisation records are maintained and auditable",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify periodic access reviews confirm authorisations remain appropriate",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(4)(ii)(C)",
+        "title": "Access Establishment and Modification",
+        "officialText": null,
+        "type": null,
+        "order": 11,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify provisioning and de-provisioning workflows are implemented for ePHI system access",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check role-based access control (RBAC) is enforced in application code",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review procedures for establishing, modifying, and terminating ePHI access",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm access modifications are logged and tied to authorisation records",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify access establishment follows defined procedures (not ad hoc)",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(5)(ii)(A)",
+        "title": "Security Reminders",
+        "officialText": null,
+        "type": null,
+        "order": 12,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review security reminder communications (newsletters, bulletins, alerts, posters)",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify reminders are distributed to all workforce members at defined frequency",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm reminders address current threats (phishing, ransomware, social engineering)",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check evidence that reminders are documented and records retained",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify reminder programme is reviewed and updated to address emerging threats",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(5)(ii)(B)",
+        "title": "Protection from Malicious Software",
+        "officialText": null,
+        "type": null,
+        "order": 13,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify anti-malware scanning is integrated into CI/CD for ePHI applications",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check build pipeline scans container images and dependencies for malicious code",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review AV/EDR deployment across all ePHI systems and endpoints",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm AV signatures are updated automatically (at minimum daily)",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify training covers how to identify and report malicious software",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(5)(ii)(C)",
+        "title": "Log-in Monitoring",
+        "officialText": null,
+        "type": null,
+        "order": 14,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify login attempt logging is implemented for all ePHI systems",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Confirm failed login events are logged with timestamp, user, and source IP",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review procedures for monitoring and reviewing login activity logs",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify workforce members are trained to report suspicious login attempts",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm login monitoring is included in regular activity review procedures",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(5)(ii)(D)",
+        "title": "Password Management",
+        "officialText": null,
+        "type": null,
+        "order": 15,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify password complexity rules (minimum length, character types) are enforced server-side",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check passwords are stored using approved one-way hashing (bcrypt, Argon2, PBKDF2)",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Test registration and password change with weak passwords and confirm rejection",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Verify no plaintext passwords appear in API responses, logs, or error messages",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review password management training materials and confirm workforce is trained",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(6)(ii)(A)",
+        "title": "Response and Reporting",
+        "officialText": null,
+        "type": null,
+        "order": 16,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review security incident response plan for completeness (identify, contain, eradicate, recover, report)",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify incident categories and escalation thresholds are defined (including breach thresholds)",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm the plan addresses ePHI-specific incident types (unauthorised access, ransomware, lost devices)",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check incident tracking system for evidence of documented incident response activities",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify the plan is reviewed and updated at defined frequency or after significant incidents",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(7)(ii)(A)",
+        "title": "Data Backup Plan",
+        "officialText": null,
+        "type": null,
+        "order": 17,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify backup configuration in IaC/config covers all ePHI data stores",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check backup encryption is configured for ePHI at rest during backup",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review data backup procedures including frequency, retention, and offsite storage",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm backup restoration has been successfully tested within defined period",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify backup integrity checks are performed and results documented",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(7)(ii)(B)",
+        "title": "Disaster Recovery Plan",
+        "officialText": null,
+        "type": null,
+        "order": 18,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review Disaster Recovery Plan (DRP) for ePHI systems",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify DRP defines RTO and RPO for each ePHI system and critical function",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm DRP addresses full lifecycle: declaration, response, recovery, return to normal",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check DRP is reviewed and updated annually and after significant infrastructure changes",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify DRP is accessible to key personnel during a disaster (not only stored on affected systems)",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(7)(ii)(C)",
+        "title": "Emergency Mode Operation Plan",
+        "officialText": null,
+        "type": null,
+        "order": 19,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review Emergency Mode Operation Plan for maintaining ePHI access during emergencies",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify plan identifies minimum necessary ePHI access required for emergency operations",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm plan addresses manual workarounds when electronic systems are unavailable",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check plan is tested at defined frequency",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify workforce members are trained on emergency mode procedures",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(7)(ii)(D)",
+        "title": "Testing and Revision Procedures",
+        "officialText": null,
+        "type": null,
+        "order": 20,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review contingency plan testing records (tabletop exercises, functional tests, full DR tests)",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify tests are conducted at defined frequency",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm test results identify gaps and drive plan improvements",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check after-action reports from contingency exercises are documented",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify plan is updated based on test findings",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(7)(ii)(E)",
+        "title": "Applications and Data Criticality Analysis",
+        "officialText": null,
+        "type": null,
+        "order": 21,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review criticality analysis identifying which ePHI applications and data are most critical to operations",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify criticality ratings drive backup frequency, RTO/RPO targets, and recovery prioritisation",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm criticality analysis covers all systems that create, receive, maintain, or transmit ePHI",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check criticality analysis is reviewed and updated when systems change",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify criticality analysis results are reflected in contingency and backup plans",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(a)(8)",
+        "title": "Evaluation",
+        "officialText": null,
+        "type": null,
+        "order": 22,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify periodic SAST/SCA scanning covers all ePHI applications as part of evaluation",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Confirm periodic vulnerability scanning and penetration testing is conducted against ePHI systems",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review most recent security evaluation/assessment report",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm evaluation covers technical and non-technical HIPAA Security Rule requirements",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify evaluation is conducted in response to environmental or operational changes affecting ePHI",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.308(b)(1)",
+        "title": "Business Associate Contracts",
+        "officialText": null,
+        "type": null,
+        "order": 23,
+        "frameworkFamilyName": "Administrative Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review BAA register and confirm a signed BAA exists for every business associate with ePHI access",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify BAAs include required provisions: permitted uses/disclosures, safeguard obligations, breach notification, return/destruction of ePHI",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm BAAs are reviewed when the business relationship changes or at contract renewal",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check that BAA execution precedes any ePHI sharing with the business associate",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify procedures exist for managing BAA non-compliance and termination",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.310(a)(2)(i)",
+        "title": "Contingency Operations",
+        "officialText": null,
+        "type": null,
+        "order": 24,
+        "frameworkFamilyName": "Physical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review procedures for facility access during contingency/disaster operations",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify access controls remain enforced (or have defined manual workarounds) during emergencies",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm essential personnel can access facilities to support ePHI recovery operations",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check contingency facility access procedures are tested as part of DR exercises",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify workforce members know emergency facility access procedures",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.310(a)(2)(ii)",
+        "title": "Facility Security Plan",
+        "officialText": null,
+        "type": null,
+        "order": 25,
+        "frameworkFamilyName": "Physical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review facility security plan documenting physical controls for ePHI locations",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify plan addresses all facilities housing ePHI systems or paper PHI records",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm plan includes physical security measures (locks, badge readers, CCTV, alarm systems)",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check plan is reviewed and updated at defined frequency",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify plan is approved by appropriate authority and communicated to relevant personnel",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.310(a)(2)(iii)",
+        "title": "Access Control and Validation Procedures",
+        "officialText": null,
+        "type": null,
+        "order": 26,
+        "frameworkFamilyName": "Physical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review physical access control and validation procedures for ePHI facilities",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify access is restricted to authorised workforce members and escorted visitors only",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm access validation (badge, PIN, biometric) is required for entry to sensitive areas",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check access lists are reviewed and updated at defined frequency",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify access is revoked promptly upon termination or role change",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.310(a)(2)(iv)",
+        "title": "Maintenance Records",
+        "officialText": null,
+        "type": null,
+        "order": 27,
+        "frameworkFamilyName": "Physical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review maintenance records for physical security components (locks, badge readers, CCTV, alarms)",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify maintenance is performed at defined frequency per vendor recommendations",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm maintenance activities are logged with date, personnel, and actions taken",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check maintenance records are retained for defined period",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify maintenance is performed by authorised and vetted personnel",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.310(b)",
+        "title": "Workstation Use",
+        "officialText": null,
+        "type": null,
+        "order": 28,
+        "frameworkFamilyName": "Physical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review workstation use policy defining appropriate functions and use of ePHI workstations",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify policy addresses physical surroundings (screen positioning, privacy screens, workstation location)",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm workforce members are trained on workstation use requirements",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check policy prohibits unauthorised software installation and personal use that could expose ePHI",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify workstation use policy is reviewed and updated at defined frequency",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.310(c)",
+        "title": "Workstation Security",
+        "officialText": null,
+        "type": null,
+        "order": 29,
+        "frameworkFamilyName": "Physical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify endpoint management (MDM/GPO) enforces screen lock, disk encryption, and AV on ePHI workstations",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check workstation hardening configuration is defined in IaC/policy and deployed consistently",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review physical workstation security measures (cable locks, location, restricted areas)",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify workforce members are trained on physical workstation security requirements",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm workstation security controls are assessed periodically for effectiveness",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.310(d)(2)(i)",
+        "title": "Disposal",
+        "officialText": null,
+        "type": null,
+        "order": 30,
+        "frameworkFamilyName": "Physical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review media disposal policy and procedures",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify disposal methods comply with NIST SP 800-88 (Clear, Purge, Destroy) for ePHI media",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm certificates of destruction are obtained and retained for all ePHI media disposal",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check disposal records cover all media types (HDD, SSD, USB, tape, mobile, paper)",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify disposal is performed by approved vendors where required and BAAs are in place",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.310(d)(2)(ii)",
+        "title": "Media Re-use",
+        "officialText": null,
+        "type": null,
+        "order": 31,
+        "frameworkFamilyName": "Physical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review media re-use procedures for sanitising ePHI before re-use",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify sanitisation method is appropriate to media type (overwrite, degauss, or equivalent)",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm sanitisation is documented before media is re-used for non-ePHI purposes",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check procedures address both internal re-use and re-use of returned leased equipment",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify workforce members performing sanitisation are trained on procedures and tools",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.310(d)(2)(iii)",
+        "title": "Accountability",
+        "officialText": null,
+        "type": null,
+        "order": 32,
+        "frameworkFamilyName": "Physical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review hardware and media inventory for all devices that store or access ePHI",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify inventory includes: device type, serial number, assigned user, location, and ePHI classification",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm inventory is updated when devices are added, moved, or removed",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check chain-of-custody documentation is maintained for ePHI-bearing media",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify inventory is audited at defined frequency to detect discrepancies",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.310(d)(2)(iv)",
+        "title": "Data Backup and Storage",
+        "officialText": null,
+        "type": null,
+        "order": 33,
+        "frameworkFamilyName": "Physical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify backup configuration includes all ePHI stored on removable media or portable devices",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check backup encryption is enforced for ePHI on portable/removable media",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review backup procedures for ePHI on devices and media before movement or maintenance",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm backup restoration from device/media backup has been tested",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify backup storage location is access-controlled and environmentally protected",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.312(a)(2)(i)",
+        "title": "Unique User Identification",
+        "officialText": null,
+        "type": null,
+        "order": 34,
+        "frameworkFamilyName": "Technical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify all users of ePHI systems are assigned unique identifiers (no shared accounts)",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check no generic, shared, or anonymous accounts can access ePHI in code or config",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Attempt ePHI access with a disabled or non-existent user ID and confirm rejection",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review user account inventory for all ePHI systems and confirm all accounts are uniquely assigned",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify process accounts and service accounts accessing ePHI are individually identified and managed",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.312(a)(2)(ii)",
+        "title": "Emergency Access Procedure",
+        "officialText": null,
+        "type": null,
+        "order": 35,
+        "frameworkFamilyName": "Technical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify emergency access accounts are implemented but strictly controlled in application/IaC",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check emergency access triggers audit logging and alerting",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review emergency access procedure documentation",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm emergency access is time-limited and requires post-use review and documentation",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify emergency access accounts are tested periodically and reset after each use",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.312(a)(2)(iii)",
+        "title": "Automatic Logoff",
+        "officialText": null,
+        "type": null,
+        "order": 36,
+        "frameworkFamilyName": "Technical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify session inactivity timeout is implemented in application code for ePHI applications",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check server-side session invalidation occurs on timeout (not just client-side redirect)",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Leave session idle for defined period and confirm automatic logoff activates",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Attempt to replay session token after logoff and confirm rejection",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review automatic logoff timeout configuration and confirm it meets policy requirements",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.312(a)(2)(iv)",
+        "title": "Encryption and Decryption",
+        "officialText": null,
+        "type": null,
+        "order": 37,
+        "frameworkFamilyName": "Technical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify ePHI at rest is encrypted using NIST-approved algorithms (AES-256 or equivalent)",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check encryption is enforced at the database, file system, and application layer in IaC/code",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review encryption configuration for all ePHI data stores (databases, file servers, backups, cloud storage)",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm key management procedures (generation, rotation, revocation, destruction) are documented",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify encryption coverage is assessed periodically to detect unencrypted ePHI",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.312(b)",
+        "title": "Audit Controls",
+        "officialText": null,
+        "type": null,
+        "order": 38,
+        "frameworkFamilyName": "Technical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify audit logging is implemented for all ePHI access, creation, modification, deletion, and transmission events",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Confirm log entries include: timestamp (with timezone), event type, user ID, object accessed, and outcome",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check logging cannot be disabled by regular application users",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review audit log management procedures including retention (minimum 6 years per HIPAA), protection, and review",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm SIEM or log aggregation covers all ePHI systems and audit review is documented",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.312(c)(2)",
+        "title": "Mechanism to Authenticate ePHI",
+        "officialText": null,
+        "type": null,
+        "order": 39,
+        "frameworkFamilyName": "Technical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify cryptographic checksums or digital signatures are applied to ePHI to detect tampering",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check file integrity monitoring (FIM) is configured for ePHI storage locations",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Attempt to modify ePHI in transit and confirm HMAC or TLS integrity detection triggers",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Test file integrity monitoring alerts by modifying a monitored ePHI file",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review integrity protection mechanisms and confirm they meet organisational policy",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.312(d)",
+        "title": "Person or Entity Authentication",
+        "officialText": null,
+        "type": null,
+        "order": 40,
+        "frameworkFamilyName": "Technical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify authentication is required before any ePHI access — no anonymous ePHI endpoints",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check password hashing uses approved algorithms (bcrypt, Argon2, PBKDF2 — not MD5/SHA-1)",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Test authentication bypass techniques (forced browsing, parameter manipulation) against ePHI endpoints",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Verify MFA is enforced for remote access to ePHI systems and privileged ePHI access",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review authentication policy and confirm it meets NIST SP 800-63B AAL requirements for ePHI access",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.312(e)(2)(i)",
+        "title": "Integrity Controls",
+        "officialText": null,
+        "type": null,
+        "order": 41,
+        "frameworkFamilyName": "Technical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify TLS is enforced for all ePHI transmissions (TLS 1.2 minimum; TLS 1.3 preferred)",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check TLS certificate validation is not disabled or bypassed in application code",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Run SSL/TLS scan (testssl.sh, SSLyze) on all endpoints that transmit ePHI",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Confirm HSTS headers are set on all ePHI web endpoints",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review transmission integrity policy and confirm it covers all ePHI transmission channels",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.312(e)(2)(ii)",
+        "title": "Encryption",
+        "officialText": null,
+        "type": null,
+        "order": 42,
+        "frameworkFamilyName": "Technical Safeguards",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Verify end-to-end encryption is implemented for all ePHI in transit",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "sast"
+                ],
+                "name": "Check no ePHI is transmitted over unencrypted channels (HTTP, FTP, Telnet, SMTP without TLS)",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Run network capture during ePHI transmission and confirm all data is encrypted",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "dast"
+                ],
+                "name": "Test for SSL/TLS downgrade attacks on ePHI transmission endpoints",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review encryption standards for ePHI in transit and confirm FIPS-validated algorithms are used where required",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.314(a)(1)",
+        "title": "Business Associate Contracts - Technical Requirements",
+        "officialText": null,
+        "type": null,
+        "order": 43,
+        "frameworkFamilyName": "Organisational Requirements",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review BAA template to confirm it requires business associates to implement administrative, physical, and technical safeguards",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify BAAs require business associates to report security incidents (including breaches) to the covered entity",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm BAAs require subcontractor BAs to enter into equivalent agreements",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check BAA audit rights allow the covered entity to assess BA compliance",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify BAA termination provisions require return or destruction of ePHI",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.314(b)(1)",
+        "title": "Group Health Plan - Plan Document Amendment",
+        "officialText": null,
+        "type": null,
+        "order": 44,
+        "frameworkFamilyName": "Organisational Requirements",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review group health plan documents to confirm they include required HIPAA security provisions",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify plan documents require the plan sponsor to implement reasonable and appropriate safeguards",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm plan documents restrict plan sponsor access to ePHI to permitted uses",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check plan documents require the plan sponsor to report security incidents",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify plan documents are updated when regulatory requirements change",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.316(a)",
+        "title": "Policies and Procedures",
+        "officialText": null,
+        "type": null,
+        "order": 45,
+        "frameworkFamilyName": "Policies, Procedures, and Documentation",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review HIPAA security policies and procedures for completeness (covering all 164.308, 164.310, 164.312 requirements)",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify policies are written, approved by appropriate authority, and implemented",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm policies reflect actual practices and current system configurations",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check policies are reviewed and updated at defined frequency or when significant changes occur",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify all workforce members with ePHI access responsibilities are trained on relevant policies",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "controlCode": "164.316(b)(1)",
+        "title": "Documentation Retention",
+        "officialText": null,
+        "type": null,
+        "order": 46,
+        "frameworkFamilyName": "Policies, Procedures, and Documentation",
+        "applicabilityScope": null,
+        "implementationType": null,
+        "isActive": true,
+        "checklists": [
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Review documentation retention policy and confirm it requires retention for 6 years from creation or last effective date",
+                "order": 1,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify retention applies to: policies, procedures, risk analyses, training records, audit logs, BAAs, and incident records",
+                "order": 2,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Confirm documentation is stored securely and protected from unauthorised access, modification, or destruction",
+                "order": 3,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Check retrieval procedures ensure documentation is accessible for OCR audits or investigations",
+                "order": 4,
+                "isActive": true
+            },
+            {
+                "type": [
+                    "doc"
+                ],
+                "name": "Verify documentation retention is technically enforced (no auto-deletion before retention period expires)",
+                "order": 5,
+                "isActive": true
+            }
+        ]
+    }
+]
